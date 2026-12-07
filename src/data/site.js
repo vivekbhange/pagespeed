@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Page Speed Check',
   origin: 'https://pagespeed.vivekbhange.tech',
-  repo: 'https://github.com/vivekbhange-hub/pagespeed',
+  repo: 'https://github.com/vivekbhange/pagespeed',
   author: 'Vivek Bhange',
   authorUrl: 'https://vivekbhange.tech',
   hub: 'https://vivekbhange.tech/tools/',
