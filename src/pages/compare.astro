@@ -3,10 +3,11 @@ import Base from '../layouts/Base.astro';
 import CheckForm from '../components/CheckForm.astro';
 import { SITE } from '../data/site.js';
 
-const title = 'Compare Website Speed Side by Side | Page Speed Check';
-const description = 'Compare the page speed and Core Web Vitals of two websites side by side, on mobile or desktop. See which is faster and why. Free.';
+const title = 'Website Speed Comparison: Compare Two Sites, Free | Page Speed Check';
+const description = 'Free page speed comparison: test two websites side by side on mobile or desktop, compare Core Web Vitals and scores, and see which site is faster and why.';
 const faq = [
   { q: 'Why do the scores change each time I test?', a: 'Lab scores come from a single simulated visit, so network and server timing make them move by a few points between runs. Test twice, and trust the Core Web Vitals from real visitors more than any single lab score.' },
+  { q: 'Does this compare website traffic or search rankings?', a: 'No. It compares speed: load time, Core Web Vitals and the lab score for each site. Speed is one of the signals Google uses for ranking, but traffic and rankings need a tool like Search Console for your own site.' },
   { q: 'Can I compare two pages on the same site?', a: 'Yes. Comparing your home page with a product or blog page often shows which page type needs work, because pages on one site usually share hosting but not images, fonts or scripts.' },
 ];
 const ld = [
@@ -21,8 +22,8 @@ const ld = [
 <Base title={title} description={description} jsonLd={ld}>
   <div class="wrap">
     <header class="page-head">
-      <h1>Compare two websites</h1>
-      <p class="lede">Test your site and a competitor's side by side, on the same device.</p>
+      <h1>Compare website speed</h1>
+      <p class="lede">A page speed comparison of two websites: test your site and a competitor's side by side, on the same device, and see which loads faster.</p>
     </header>
     <CheckForm mode="compare" />
   </div>
